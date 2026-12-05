@@ -11,9 +11,8 @@ Copy and paste this loader function into your R script. It acts as a bridge to t
 
 ```R
 CallRVizToolbox <- function(file) {
-  source(paste0(
-    "https://raw.githubusercontent.com/daotran-rnd/chart-map-functions/main/r_functions/",
-    file)) }
+  source(sprintf("https://raw.githubusercontent.com/daotran-rnd/chart-map-functions/main/r_functions/%s.R",
+         sub("\\.R$", "", file, ignore.case = TRUE))) }
 ```
 
 ### Step 2: Load a specific visualisation tool
